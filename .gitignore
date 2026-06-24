@@ -1,0 +1,22 @@
+# ─── Root-level gitignore ─────────────────────────────────────────────────────
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Logs
+*.log
+logs/
+
+# Environment files at root level
+.env
+.env.local
